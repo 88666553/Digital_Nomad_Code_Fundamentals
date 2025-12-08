@@ -1,0 +1,132 @@
+# 数字游民Python基础项目 - Git忽略文件
+
+# Python字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 构建和分发文件
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+pyvenv/
+.ENV/
+
+# 环境配置文件（敏感信息）
+.env
+.env.local
+.env.*.local
+config.py
+secrets.json
+
+# IDE和编辑器配置
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vscode/settings.json
+.vscode/launch.json
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.backup
+.cache/
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 数据库文件
+*.db
+*.sqlite3
+*.sqlite
+
+# API和配置文件（敏感信息）
+api_keys.txt
+credentials.json
+config.ini
+
+# 媒体文件（可选，根据需要控制版本）
+# 音频文件（保留注释，如果需要版本控制可删除这些行）
+audio/*
+!audio/.gitkeep
+
+# 视频文件
+videos/*
+!videos/.gitkeep
+
+# 图片文件
+images/*
+!images/.gitkeep
+
+# 压缩文件
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.gz
+
+# 文档生成文件
+docs/_build/
+site/
+
+# 备份文件
+*.orig
+*.rej
+
+# 编辑器备份
+*~
+
+# 特定于项目的忽略
+archives/*
+!archives/.gitkeep

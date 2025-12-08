@@ -1,0 +1,27 @@
+# Python API 环境变量管理示例项目依赖包
+# 安装命令: pip install -r requirements.txt
+
+# requests - HTTP 请求库，用于调用 API
+# 功能：简化 HTTP 请求操作，支持 GET、POST 等方法
+# 官网: https://docs.python-requests.org/
+requests>=2.25.0
+
+# python-dotenv - 环境变量管理库
+# 功能：从 .env 文件中加载环境变量
+# 官网: https://github.com/theskumar/python-dotenv
+python-dotenv>=0.19.0
+
+# click - 命令行界面创建库
+# 功能：简化命令行工具的创建，支持参数、选项、子命令等
+# 官网: https://click.palletsprojects.com/
+click>=8.0.0
+
+# gradio - Web UI 创建库
+# 功能：快速创建机器学习模型的交互式 Web 界面
+# 官网: https://gradio.app/
+gradio>=4.0.0
+
+# numpy - 数值计算库
+# 功能：支持大型多维数组和矩阵运算
+# 官网: https://numpy.org/
+numpy>=1.21.0
